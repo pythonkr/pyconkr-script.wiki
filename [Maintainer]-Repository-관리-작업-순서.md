@@ -19,3 +19,4 @@
 - [Github에서 Rebase and Merge 설정하는 방법](https://github.blog/2016-09-26-rebase-and-merge-pull-requests/)
   - [git scm - Rebase](https://git-scm.com/book/ko/v2/Git-브랜치-Rebase-하기)
   - [Github help- Rebase and Merge](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#rebase-and-merge-your-pull-request-commits)
+- [Cleaning up commit history with git rebase](https://medium.com/nona-web/cleaning-up-commit-history-with-git-rebase-61dc41d2829c)

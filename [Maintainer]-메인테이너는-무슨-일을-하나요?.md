@@ -1,6 +1,6 @@
 - 자막 컨트리뷰션을 잘 진행할 수 있도록 리포지토리를 잘 가꿉니다. 
   - 제안하는 이슈를 보고 실제 리포지토리에 반영하거나
-  - 파이콘 한국 자막 스크립트 업로드하고 (예. [commit1](https://github.com/pythonkr/pyconkr-script/commit/5ba12da54d86b8949efcf95ec59b7738b58c6dcb) / [commit2](https://github.com/pythonkr/pyconkr-script/commit/e5b9b10f076e8fe48b086bb6d17a9ec283253c24))
+  - [파이콘 한국 자막 스크립트 업로드](https://github.com/pythonkr/pyconkr-script/wiki/%5BMaintainer%5D-%EC%9E%90%EB%A7%89-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%A5%BC-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%A0-%EB%95%8C-%EC%B2%B4%ED%81%AC%EC%82%AC%ED%95%AD)하고 (예. [commit1](https://github.com/pythonkr/pyconkr-script/commit/5ba12da54d86b8949efcf95ec59b7738b58c6dcb) / [commit2](https://github.com/pythonkr/pyconkr-script/commit/e5b9b10f076e8fe48b086bb6d17a9ec283253c24))
   - [Contributor를 README.md 에 추가하기](https://github.com/pythonkr/pyconkr-script/wiki/%5BMaintainer%5DContributor%EB%A5%BC-README.md-%EC%97%90-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
   - [오래 작업이 되지 않는 자막기여 issue 를 정리하기](https://github.com/pythonkr/pyconkr-script/issues/37#issuecomment-600064528)
 - 리포지토리를 수정할 경우 [관리하는 방법](https://github.com/pythonkr/pyconkr-script/wiki/%5BMaintainer%5D-Repository-%EA%B4%80%EB%A6%AC-%EC%9E%91%EC%97%85-%EC%88%9C%EC%84%9C)을 참고하세요.

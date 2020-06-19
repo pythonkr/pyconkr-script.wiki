@@ -4,3 +4,4 @@
   - [Contributor를 README.md 에 추가하기](https://github.com/pythonkr/pyconkr-script/wiki/%5BMaintainer%5DContributor%EB%A5%BC-README.md-%EC%97%90-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
   - [오래 작업이 되지 않는 자막기여 issue 를 정리하기](https://github.com/pythonkr/pyconkr-script/issues/37#issuecomment-600064528)
 - 리포지토리를 수정할 경우 [관리하는 방법](https://github.com/pythonkr/pyconkr-script/wiki/%5BMaintainer%5D-Repository-%EA%B4%80%EB%A6%AC-%EC%9E%91%EC%97%85-%EC%88%9C%EC%84%9C)을 참고하세요.
+- [자막표시규칙](https://github.com/pythonkr/pyconkr-script/blob/master/subtitle-notation.md)를 논의 후, 업데이트합니다.
